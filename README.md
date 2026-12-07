@@ -15,7 +15,8 @@ Here are some ideas to get you started:
 
 ## 😊 About Me
 ### Hi there 👋 I'm Kim Jaewoo.
-- KU CYDF 20
+- **M.S. in School of Computing**, KAIST (2026 - present)
+- **B.S. in Cyber Defense**, Korea University (2020 - 2025)
 
 [![Solved.ac
 프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=eoaud0108)](https://solved.ac/eoaud0108)
